@@ -18,6 +18,22 @@ I work primarily with **Flutter and Dart**, with experience across full-stack de
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" height="40" alt="PostgreSQL, MySQL, MongoDB" /> |
 | **DevOps & tools** | <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,postman" height="40" alt="Docker, Linux, Git, GitHub Actions, Postman" /> |
 
+
+## GitHub statistics
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ChAtHuRa7&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1220&title_color=67D4EE&text_color=B6D3E4&icon_color=67D4EE" alt="GitHub statistics" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChAtHuRa7&layout=compact&hide_border=true&bg_color=0B1220&title_color=67D4EE&text_color=B6D3E4&langs_count=8" alt="Most used languages" />
+
+  <br/><br/>
+
+  <img width="99%" src="https://streak-stats.demolab.com/?user=ChAtHuRa7&hide_border=true&background=0B1220&stroke=15354C&ring=67D4EE&fire=67D4EE&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=67D4EE&sideLabels=B6D3E4&dates=8BA9BC&disable_animations=true" alt="GitHub contribution streak" />
+
+</div>
+
+
 ## Currently exploring
 
 - Flutter internals, rendering pipelines and the Dart runtime

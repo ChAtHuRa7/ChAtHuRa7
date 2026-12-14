@@ -1,113 +1,125 @@
 
-<h1 align="center">Kasun Mihijaya</h1>
+<!-- Profile Header -->
 
-<h3 align="center">
-  Software Engineer | Mobile & Full-Stack Development
-</h3>
+<div align="center">
 
-<p align="center">
-  Building reliable mobile applications and the systems behind them.
-</p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080f20,50:142d4e,100:176b91&height=220&section=header&text=Kasun%20Mihijaya&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer&descSize=18&descAlignY=55" alt="Kasun Mihijaya - Software Engineer" />
 
-<p align="center">
-  Based in Sri Lanka
-</p>
+  <h2>Engineering beyond the interface.</h2>
 
----
+  <p>
+    <b>Mobile Engineering · Full-Stack Development · Software Architecture</b>
+  </p>
 
-## About Me
+  <p>
+    🇱🇰 Sri Lanka
+  </p>
 
-I'm a software engineer specializing in cross-platform mobile
-application development, with experience in backend engineering
-and full-stack web development.
+</div>
 
-I enjoy building practical software solutions and understanding
-the engineering principles behind them — from application
-architecture and state management to backend services,
-databases, and production deployments.
+<!-- About Me -->
 
-My interests include writing maintainable code, improving
-application performance, and designing reliable software systems.
+## About me
 
-## Technical Expertise
+I'm a software engineer with a focus on **mobile and full-stack development**.
 
-### Mobile Development
+I enjoy building intuitive applications, designing reliable backend systems,
+and understanding the engineering behind modern software.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase" />
-</p>
+My approach combines clean architecture, thoughtful user experiences,
+maintainable code, and continuous learning.
 
-Flutter · Dart · Riverpod · Provider · Firebase
+I believe that great software is not only about what it does,
+but also how well it is designed, built, and maintained.
 
-### Backend Engineering
+<!-- Engineering Focus -->
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,java,spring,nodejs" />
-</p>
+## Engineering focus
 
-REST APIs · Authentication · Business Logic · API Integration
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Mobile Engineering</h3>
+      Cross-platform applications, state management,
+      native integrations, and application performance.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏗️ Software Architecture</h3>
+      Maintainable, modular, and scalable application
+      design with a focus on clean code.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Backend & APIs</h3>
+      REST APIs, authentication, business logic,
+      and database-driven systems.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 DevOps & Delivery</h3>
+      Containerization, CI/CD automation,
+      Linux environments, and production deployments.
+    </td>
+  </tr>
+</table>
 
-### Frontend Development
+<!-- Technology Stack -->
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux" />
-</p>
+## Technology stack
 
-TypeScript · JavaScript · React · Next.js · Redux
+### Mobile development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" alt="Flutter, Dart, Firebase" />
+
+`Flutter` `Dart` `Riverpod` `Provider` `Firebase`
+
+### Backend engineering
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,nodejs,flask" alt="Python, FastAPI, Java, Spring, Node.js, Flask" />
+
+`Python` `FastAPI` `Java` `Spring Boot` `Node.js` `Flask`
+
+### Frontend development
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux" alt="TypeScript, JavaScript, React, Next.js, Redux" />
+
+`TypeScript` `JavaScript` `React` `Next.js` `Redux`
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" />
 
-PostgreSQL · MySQL · MariaDB · MongoDB
+`PostgreSQL` `MySQL` `MariaDB` `MongoDB`
 
-### DevOps & Development Tools
+### Infrastructure & development tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,postman" />
-</p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,postman,vscode" alt="Docker, Git, GitHub, GitHub Actions, Linux, Postman, VS Code" />
 
-Docker · CI/CD · Linux · VPS Deployment · Version Control
+`Docker` `Git` `GitHub Actions` `Linux` `Postman` `VS Code`
 
-## Engineering Experience
+<!-- Learning & Interests -->
 
-| Domain | Experience |
-| :--- | :--- |
-| Mobile Applications | Cross-platform development, state management, API integration and Android/iOS releases |
-| Backend Systems | REST API development, authentication, business logic and database integration |
-| Full-Stack Applications | Responsive web applications, e-commerce platforms and business systems |
-| Infrastructure | Containerization, automated deployments and Linux server management |
+## Beyond the code
 
-## Selected Work
+Currently diving deeper into:
 
-### Financial Services Applications
+- Flutter internals, rendering pipelines, and framework architecture
+- Mobile application performance and memory optimization
+- System design and distributed systems
+- Software architecture and engineering principles
 
-Mobile applications for financial services, including account
-management, savings, loans, repayment information and financial
-calculations.
-
-### E-Commerce Platforms
-
-Full-stack e-commerce development involving storefronts,
-POS integrations, customer authentication and application
-performance improvements.
-
-### Market Sentiment Analysis
-
-Backend services involving financial news processing,
-sentiment analysis, scheduled tasks and database integration.
-
-## Currently Exploring
-
-- Flutter framework internals and rendering architecture
-- Mobile application performance optimization
-- Software architecture and system design
-- Scalable backend systems
+<!-- Engineering Philosophy -->
 
 ---
 
-<p align="center">
-  <i>Interested in how software works, not just how to make it work.</i>
-</p>
+<div align="center">
+
+  <h3>Build with purpose. Engineer with curiosity.</h3>
+
+  <p>
+    <i>Always learning. Always improving.</i>
+  </p>
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080f20,50:142d4e,100:176b91&height=100&section=footer" alt="" />
+
+</div>
